@@ -1,0 +1,7 @@
+# Personal values: your coupon number stays out of the repository
+coupon.local.json
+
+# Node / OS noise
+node_modules/
+.DS_Store
+*.log

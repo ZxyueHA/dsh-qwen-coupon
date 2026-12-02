@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Qwen coupon",
+    "description": "Sidebar panel that reads the coupon balance, face value, and expiry from Aliyun billing after you sign in. Signing in happens in a separate browser window; the session stays on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}

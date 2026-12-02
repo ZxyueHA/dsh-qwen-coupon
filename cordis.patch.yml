@@ -1,0 +1,9 @@
+# The panel, plus the private browser profile it drives.
+# Personal values go in coupon.local.json (git-ignored), or as config here:
+#   config:
+#     couponNo: 'YOUR_COUPON_NO'
+- insert:
+    - id: qwen-coupon
+      name: '@local/dsh-qwen-coupon'
+      config:
+        cacheTtlMs: 60000

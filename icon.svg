@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Qwen coupon">
+  <rect x="4" y="14" width="56" height="36" rx="8" fill="#4D6BFE"/>
+  <path d="M25 14v4.5a3.2 3.2 0 0 1 0 6.4V29a3.2 3.2 0 0 1 0 6.4V40a3.2 3.2 0 0 1 0 6.4V50" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 6"/>
+  <circle cx="40" cy="32" r="11" fill="#FFFFFF" fill-opacity="0.16"/>
+  <path d="M35.6 25.4h8.8M35.6 30.1h8.8M40 25.4V39M36.6 33.2l3.4 5.8 3.4-5.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

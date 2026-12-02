@@ -33,7 +33,7 @@ DSH 左侧边栏多一个「千问卡券」面板，点开就能看到阿里云�
 **第 1 步：把目录放到本机任意位置**
 
 ```bash
-git clone <仓库地址> dsh-qwen-coupon
+git clone https://github.com/ZxyueHA/dsh-qwen-coupon.git
 ```
 
 > Windows 上同样用 `git clone`，或直接下载 ZIP 解压到任意目录（路径里有空格也没关系）。
